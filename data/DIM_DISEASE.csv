@@ -1,0 +1,31 @@
+disease_key,disease_name,department_key
+1,Hypertension,2
+2,Heart Disease,2
+3,Arrhythmia,2
+4,Migraine,3
+5,Epilepsy,3
+6,Stroke,3
+7,Fracture,4
+8,Arthritis,4
+9,Osteoporosis,4
+10,Asthma,7
+11,Pneumonia,7
+12,COPD,7
+13,Diabetes,1
+14,Viral Fever,1
+15,Thyroid Disorder,1
+16,Gastritis,10
+17,Ulcer,10
+18,IBS,10
+19,Skin Allergy,6
+20,Psoriasis,6
+21,Eczema,6
+22,Leukemia,9
+23,Breast Cancer,9
+24,Lung Cancer,9
+25,Common Cold,5
+26,Chickenpox,5
+27,Ear Infection,5
+28,Radiology Screening,8
+29,MRI Evaluation,8
+30,CT Evaluation,8
